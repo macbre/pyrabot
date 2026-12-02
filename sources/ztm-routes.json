@@ -18,7 +18,7 @@
         "ROSR04",
         "ROSR30"
       ],
-      "brygady": 2,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -198,7 +198,7 @@
         "Po\u0142abska"
       ],
       "przebieg": "MA\u0141E GARBARY - Ma\u0142e Garbary - Pl. Wielkopolski - Pl. Ratajskiego - Fredry - Roosevelta - Pu\u0142askiego - Winogrady - Murawa - Aleje Solidarno\u015bci - PO\u0141ABSKA",
-      "color1": "115740",
+      "color1": "115722",
       "color2": "FFFFFF",
       "przystankiSymbole": [
         "ARPO41",
@@ -240,10 +240,10 @@
       "typ": "tram",
       "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
       "petle": [
-        "Zawady",
-        "G\u00f3rczyn PKM"
+        "G\u00f3rczyn PKM",
+        "Zawady"
       ],
-      "przebieg": "ZAWADY - Podwale - Jana Paw\u0142a II - K\u00f3rnicka - Mostowa - Pl. Bernardy\u0144ski - Podg\u00f3rna - Aleje Marcinkowskiego - 27 Grudnia - Gwarna - \u015awi\u0119ty Marcin - Towarowa - Matyi - G\u0142ogowska - G\u00d3RCZYN PKM",
+      "przebieg": "G\u00d3RCZYN PKM - Matyi - Towarowa - \u015awi\u0119ty Marcin - Aleje Marcinkowskiego - Podg\u00f3rna - Pl. Bernardy\u0144ski - Mostowa - K\u00f3rnicka - Jana Paw\u0142a II - Podwale - ZAWADY",
       "color1": "6CC24A",
       "color2": "000000",
       "przystankiSymbole": [
@@ -302,7 +302,7 @@
         "Mi\u0142ostowo",
         "Junikowo"
       ],
-      "przebieg": "MI\u0141OSTOWO - Jana Paw\u0142a II - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - Bukowska - Grunwaldzka - JUNIKOWO",
+      "przebieg": "MI\u0141OSTOWO - Warszawska - Jana Paw\u0142a II - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - Bukowska - Grunwaldzka - JUNIKOWO",
       "color1": "009639",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -813,7 +813,7 @@
         "Staro\u0142\u0119ka PKM",
         "Junikowo"
       ],
-      "przebieg": "STARO\u0141\u0118KA PKM - Zamenhofa - Krzywoustego - Strzelecka - Aleje Marcinkowskiego - 27 Grudnia - Gwarna - \u015awi\u0119ty Marcin - Bukowska - Grunwaldzka - JUNIKOWO",
+      "przebieg": "STARO\u0141\u0118KA PKM - Zamenhofa - Jana Paw\u0142a II - K\u00f3rnicka - Mostowa - Pl. Bernardy\u0144ski - Podg\u00f3rna - Aleje Marcinkowskiego - 27 Grudnia - Gwarna - \u015awi\u0119ty Marcin - Bukowska - Grunwaldzka - JUNIKOWO",
       "color1": "AD841F",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -886,7 +886,7 @@
         "ZAME71",
         "ZAME72"
       ],
-      "brygady": 16,
+      "brygady": 17,
       "brygady_laczone": []
     },
     {
@@ -1108,7 +1108,7 @@
         "ZAME71",
         "ZAME72"
       ],
-      "brygady": 11,
+      "brygady": 12,
       "brygady_laczone": [
         "4"
       ]
@@ -1121,7 +1121,7 @@
         "Franowo",
         "Ogrody"
       ],
-      "przebieg": "FRANOWO - Szwajcarska - Pia\u015bnicka - Chartowo - \u017begrze - Hetma\u0144ska - Zamenhofa - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - D\u0105browskiego - OGRODY",
+      "przebieg": "FRANOWO - Szwajcarska - Pia\u015bnicka - Trasa K\u00f3rnicka - Warczyg\u0142owy - Jana Paw\u0142a II - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - D\u0105browskiego - OGRODY",
       "color1": "FEDB00",
       "color2": "000000",
       "przystankiSymbole": [
@@ -1180,6 +1180,47 @@
       "brygady_laczone": [
         "7"
       ]
+    },
+    {
+      "name": "24",
+      "typ": "tram",
+      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
+      "petle": [
+        "G\u00f3rczyn PKM",
+        "G\u00f3rczyn PKM"
+      ],
+      "przebieg": "G\u00d3RCZYN PKM - G\u0142ogowska - Roosevelta - \u015awi\u0119ty Marcin - Aleje Marcinkowskiego - 27 Grudnia - Gwarna - \u015awi\u0119ty Marcin - Roosevelta - G\u0142ogowska - G\u00d3RCZYN PKM",
+      "color1": "FFFFFF",
+      "color2": "000000",
+      "przystankiSymbole": [
+        "DWZA71",
+        "DWZA72",
+        "GLHE71",
+        "GLHE72",
+        "GORC41",
+        "GORC42",
+        "GRUD72",
+        "GWAR71",
+        "KRAU71",
+        "KRAU72",
+        "MODW71",
+        "MODW72",
+        "MRCI71",
+        "MRCI72",
+        "PAWI71",
+        "PAWI72",
+        "RKAP73",
+        "RKAP74",
+        "RYLA71",
+        "RYLA72",
+        "SIEL71",
+        "SIEL72",
+        "SWMN71",
+        "ZAME71",
+        "ZAME72"
+      ],
+      "brygady": 1,
+      "brygady_laczone": []
     },
     {
       "name": "92",
@@ -1243,98 +1284,6 @@
         "WSPO42"
       ],
       "brygady": 13,
-      "brygady_laczone": []
-    },
-    {
-      "name": "96",
-      "typ": "tram",
-      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
-      "petle": [
-        "Ogrody",
-        "Junikowo"
-      ],
-      "przebieg": "OGRODY - D\u0105browskiego - Przybyszewskiego - Reymonta - Hetma\u0144ska - Zamenhofa - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - Bukowska - Grunwaldzka - JUNIKOWO",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "ARCI41",
-        "ARCI42",
-        "AREN41",
-        "AREN42",
-        "AWF41",
-        "AWF73",
-        "BALT42",
-        "BALT71",
-        "BUDZ41",
-        "BUDZ42",
-        "BUKO41",
-        "BUKO42",
-        "BULG41",
-        "BULG42",
-        "CMNA41",
-        "CMNA42",
-        "DRZE41",
-        "DRZE42",
-        "GLHE43",
-        "GLHE44",
-        "GROC41",
-        "GROC42",
-        "GROT71",
-        "GROT72",
-        "HEWI41",
-        "HEWI42",
-        "JUNI41",
-        "JUNI42",
-        "JUNI43",
-        "KOLE41",
-        "KOLE42",
-        "MATE42",
-        "MATE71",
-        "MODW71",
-        "MODW72",
-        "OGDY41",
-        "OGDY42",
-        "OPIA41",
-        "OPIA42",
-        "ORZE41",
-        "ORZE42",
-        "OSTR41",
-        "OSTR42",
-        "POGL41",
-        "POGL42",
-        "POLW41",
-        "POLW42",
-        "ROLN41",
-        "ROLN42",
-        "RONJ41",
-        "RONJ42",
-        "RONJ73",
-        "RONJ74",
-        "ROSK41",
-        "ROSK42",
-        "RRAT71",
-        "RRAT72",
-        "RRAT75",
-        "RRAT76",
-        "RSTA41",
-        "RSTA42",
-        "RSTA43",
-        "RSTA44",
-        "SERA71",
-        "SERA72",
-        "TRAU43",
-        "TRAU44",
-        "WEGO41",
-        "WEGO42",
-        "WIER41",
-        "WIER42",
-        "WIOS71",
-        "WIOS72",
-        "WOJS41",
-        "ZERO71",
-        "ZERO72"
-      ],
-      "brygady": 11,
       "brygady_laczone": []
     },
     {
@@ -1892,8 +1841,9 @@
         "ZELA01",
         "ZELA02"
       ],
-      "brygady": 19,
+      "brygady": 20,
       "brygady_laczone": [
+        "154",
         "166",
         "184"
       ]
@@ -1961,7 +1911,7 @@
         "ZAKL01",
         "ZAKL02"
       ],
-      "brygady": 7,
+      "brygady": 8,
       "brygady_laczone": []
     },
     {
@@ -2008,8 +1958,10 @@
         "WIEP01",
         "WIEP02"
       ],
-      "brygady": 16,
-      "brygady_laczone": []
+      "brygady": 21,
+      "brygady_laczone": [
+        "152"
+      ]
     },
     {
       "name": "156",
@@ -2200,7 +2152,7 @@
         "ZLOT01",
         "ZLOT02"
       ],
-      "brygady": 13,
+      "brygady": 14,
       "brygady_laczone": [
         "148",
         "168"
@@ -2266,7 +2218,7 @@
         "WOPO04",
         "WOPO08"
       ],
-      "brygady": 10,
+      "brygady": 11,
       "brygady_laczone": [
         "176"
       ]
@@ -2320,7 +2272,7 @@
         "WIAT03",
         "WIAT04"
       ],
-      "brygady": 11,
+      "brygady": 17,
       "brygady_laczone": [
         "196"
       ]
@@ -2526,7 +2478,7 @@
         "ZIEM01",
         "ZIEM02"
       ],
-      "brygady": 16,
+      "brygady": 18,
       "brygady_laczone": [
         "152"
       ]
@@ -2592,7 +2544,7 @@
         "WLOD01",
         "WLOD02"
       ],
-      "brygady": 9,
+      "brygady": 10,
       "brygady_laczone": [
         "214",
         "911"
@@ -2655,7 +2607,7 @@
         "ZAME01",
         "ZAME02"
       ],
-      "brygady": 16,
+      "brygady": 17,
       "brygady_laczone": [
         "159"
       ]
@@ -2854,7 +2806,8 @@
       ],
       "brygady": 15,
       "brygady_laczone": [
-        "182"
+        "182",
+        "215"
       ]
     },
     {
@@ -3149,7 +3102,7 @@
         "ZONK01",
         "ZONK02"
       ],
-      "brygady": 8,
+      "brygady": 7,
       "brygady_laczone": [
         "727"
       ]
@@ -3212,7 +3165,7 @@
         "ZAWA02",
         "ZAWA03"
       ],
-      "brygady": 20,
+      "brygady": 21,
       "brygady_laczone": [
         "183"
       ]
@@ -3261,7 +3214,7 @@
         "TREB01",
         "TREB02"
       ],
-      "brygady": 9,
+      "brygady": 11,
       "brygady_laczone": [
         "145"
       ]
@@ -3505,7 +3458,7 @@
         "ZAWA02",
         "ZAWA03"
       ],
-      "brygady": 17,
+      "brygady": 18,
       "brygady_laczone": [
         "178"
       ]
@@ -3579,7 +3532,7 @@
         "WOLK01",
         "WOLK02"
       ],
-      "brygady": 17,
+      "brygady": 25,
       "brygady_laczone": [
         "152"
       ]
@@ -3888,7 +3841,7 @@
         "ZEKA01",
         "ZEKA02"
       ],
-      "brygady": 10,
+      "brygady": 11,
       "brygady_laczone": [
         "151"
       ]
@@ -4157,7 +4110,7 @@
         "WIAT03",
         "WIAT04"
       ],
-      "brygady": 12,
+      "brygady": 19,
       "brygady_laczone": [
         "162"
       ]
@@ -4272,7 +4225,7 @@
         "ZIII41",
         "ZIII42"
       ],
-      "brygady": 7,
+      "brygady": 9,
       "brygady_laczone": [
         "12",
         "202"
@@ -4700,7 +4653,9 @@
         "ZNTK02"
       ],
       "brygady": 6,
-      "brygady_laczone": []
+      "brygady_laczone": [
+        "171"
+      ]
     },
     {
       "name": "216",
@@ -5145,7 +5100,7 @@
         "ZEGL01",
         "ZEGL02"
       ],
-      "brygady": 2,
+      "brygady": 3,
       "brygady_laczone": [
         "158"
       ]
@@ -5485,7 +5440,7 @@
         "WOPO04",
         "ZOWY01"
       ],
-      "brygady": 3,
+      "brygady": 5,
       "brygady_laczone": [
         "216"
       ]
@@ -5598,7 +5553,7 @@
         "G\u00f3rczyn PKM",
         "G\u0142uchowo Stawna"
       ],
-      "przebieg": "G\u00d3RCZYN PKM - Zgoda - G\u0142ogowska - Lerczak\u00f3wny - Kowalewicka - Kotowo - Lubo\u0144/Poniatowskiego - Lubo\u0144/11 Listopada - Komorniki/\u017babikowska - Komorniki/Komornicka - Komorniki/Pozna\u0144ska - Szreniawa/Pozna\u0144ska - Rosn\u00f3wko/Termalna - Rosn\u00f3wko/Bukowa - Walerianowo/Bukowa - Rosnowo/Bukowa - Chom\u0119cice/Pozna\u0144ska - Konarzewo/Pozna\u0144ska - Chom\u0119cice/Pozna\u0144ska - G\u0142uchowo/Stawna - G\u0141UCHOWO STAWNA",
+      "przebieg": "G\u00d3RCZYN PKM - Zgoda - G\u0142ogowska - Lerczak\u00f3wny - Kowalewicka - Kotowo - Lubo\u0144/Ko\u015bciuszki - Lubo\u0144/11 Listopada - Lubo\u0144/Poniatowskiego - Lubo\u0144/11 Listopada - Komorniki/\u017babikowska - Komorniki/Komornicka - Komorniki/Pozna\u0144ska - Szreniawa/Pozna\u0144ska - Rosn\u00f3wko/Termalna - Rosn\u00f3wko/Bukowa - Walerianowo/Bukowa - Rosnowo/Bukowa - Chom\u0119cice/Pozna\u0144ska - Konarzewo/Pozna\u0144ska - Chom\u0119cice/Pozna\u0144ska - G\u0142uchowo/Stawna - G\u0141UCHOWO STAWNA",
       "color1": "000000",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -6658,7 +6613,7 @@
         "WDNZ01",
         "WDNZ02"
       ],
-      "brygady": 10,
+      "brygady": 11,
       "brygady_laczone": [
         "198"
       ]
@@ -9602,7 +9557,7 @@
         "D\u0119biec PKM",
         "G\u00f3rczyn PKM"
       ],
-      "przebieg": "D\u0118BIEC PKM - 28 Czerwca 1956 r. - Lubo\u0144/D\u0119biecka - Lubo\u0144/Powsta\u0144c\u00f3w Wlkp. - Lubo\u0144/Streicha - Lubo\u0144/Dworcowa - Lubo\u0144/Fabryczna - Lubo\u0144/Wojska Polskiego - Lubo\u0144/11 Listopada - Lubo\u0144/Poniatowskiego - Kotowo - Modlibowskiej - G\u0142ogowska - Zgoda - G\u00d3RCZYN PKM",
+      "przebieg": "D\u0118BIEC PKM - 28 Czerwca 1956 r. - Lubo\u0144/D\u0119biecka - Lubo\u0144/Powsta\u0144c\u00f3w Wlkp. - Lubo\u0144/Streicha - Lubo\u0144/Dworcowa - Lubo\u0144/Fabryczna - Lubo\u0144/Wojska Polskiego - Lubo\u0144/11 Listopada - Lubo\u0144/Poniatowskiego - Lubo\u0144/11 Listopada - Lubo\u0144/Ko\u015bciuszki - Kotowo - Modlibowskiej - G\u0142ogowska - Zgoda - G\u00d3RCZYN PKM",
       "color1": "525252",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -9678,9 +9633,9 @@
       "agency": "Przedsi\u0119biorstwo Transportowe Translub Sp. z o.o.",
       "petle": [
         "D\u0119biec PKM",
-        "Lubo\u0144 \u017babikowo"
+        "Sycowska Centrum Handlowe"
       ],
-      "przebieg": "D\u0118BIEC PKM - Opolska - Lubo\u0144/\u017babikowska - Lubo\u0144/Ko\u015bciuszki - Lubo\u0144/Poniatowskiego - LUBO\u0143 \u017bABIKOWO",
+      "przebieg": "D\u0118BIEC PKM - Opolska - Lubo\u0144/\u017babikowska - Lubo\u0144/Ko\u015bciuszki - Lubo\u0144/Poniatowskiego - Lubo\u0144/Przy Autostradzie - Op\u0142otki - SYCOWSKA CENTRUM HANDLOWE",
       "color1": "525252",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -10266,7 +10221,7 @@
         "Komorniki Osiedle Zielone Wzg\u00f3rze",
         "G\u00f3rczyn PKM"
       ],
-      "przebieg": "KOMORNIKI OS. ZIELONE WZG\u00d3RZE - Komorniki/Sadowa - Komorniki/M\u0142y\u0144ska - Komorniki/Zak\u0142adowa - Komorniki/Nizinna - Komorniki/Komornicka - Komorniki/\u017babikowska - Lubo\u0144/11 Listopada - Lubo\u0144/Poniatowskiego - Kotowo - Modlibowskiej - G\u0142ogowska - Zgoda - G\u00d3RCZYN PKM",
+      "przebieg": "KOMORNIKI OS. ZIELONE WZG\u00d3RZE - Komorniki/Sadowa - Komorniki/M\u0142y\u0144ska - Komorniki/Zak\u0142adowa - Komorniki/Nizinna - Komorniki/Komornicka - Komorniki/\u017babikowska - Lubo\u0144/11 Listopada - Lubo\u0144/Poniatowskiego - Lubo\u0144/11 Listopada - Lubo\u0144/Ko\u015bciuszki - Kotowo - Modlibowskiej - G\u0142ogowska - Zgoda - G\u00d3RCZYN PKM",
       "color1": "525252",
       "color2": "FFFFFF",
       "przystankiSymbole": [
@@ -10749,7 +10704,7 @@
         "ZONK01",
         "ZONK02"
       ],
-      "brygady": 6,
+      "brygady": 5,
       "brygady_laczone": [
         "177"
       ]
@@ -12612,24 +12567,6 @@
       "brygady_laczone": []
     },
     {
-      "name": "899",
-      "typ": "bus",
-      "agency": "Zak\u0142ad Us\u0142ug Komunikacyjnych ROKBUS Sp. z o.o.",
-      "petle": [
-        "Kiekrz Cosmo",
-        "Rokietnica W\u0119ze\u0142 Przesiadkowy"
-      ],
-      "przebieg": "KIEKRZ COSMO - Kiekrz/Dojazd - Rokietnica/Dworcowa - ROKIETNICA W\u0118ZE\u0141 PRZESIADKOWY",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "COS01",
-        "RKPKM03"
-      ],
-      "brygady": 5,
-      "brygady_laczone": []
-    },
-    {
       "name": "901",
       "typ": "bus",
       "agency": "Zak\u0142ad Komunikacji Publicznej Suchy Las Sp. z o.o.",
@@ -13027,7 +12964,7 @@
         "WLOD01",
         "WLOD02"
       ],
-      "brygady": 10,
+      "brygady": 13,
       "brygady_laczone": [
         "167"
       ]
