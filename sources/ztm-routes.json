@@ -198,7 +198,7 @@
         "Po\u0142abska"
       ],
       "przebieg": "MA\u0141E GARBARY - Ma\u0142e Garbary - Pl. Wielkopolski - Pl. Ratajskiego - Fredry - Roosevelta - Pu\u0142askiego - Winogrady - Murawa - Aleje Solidarno\u015bci - PO\u0141ABSKA",
-      "color1": "115722",
+      "color1": "115740",
       "color2": "FFFFFF",
       "przystankiSymbole": [
         "ARPO41",
@@ -886,7 +886,7 @@
         "ZAME71",
         "ZAME72"
       ],
-      "brygady": 17,
+      "brygady": 16,
       "brygady_laczone": []
     },
     {
@@ -1220,6 +1220,53 @@
         "ZAME72"
       ],
       "brygady": 1,
+      "brygady_laczone": []
+    },
+    {
+      "name": "33",
+      "typ": "tram",
+      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
+      "petle": [
+        "Franowo",
+        "Budziszy\u0144ska"
+      ],
+      "przebieg": "FRANOWO - Szwajcarska - Pia\u015bnicka - Trasa K\u00f3rnicka - Warczyg\u0142owy - K\u00f3rnicka - Mostowa - Pl. Bernardy\u0144ski - Podg\u00f3rna - Aleje Marcinkowskiego - 27 Grudnia - Gwarna - \u015awi\u0119ty Marcin - Bukowska - Grunwaldzka - BUDZISZY\u0143SKA",
+      "color1": "FFFFFF",
+      "color2": "000000",
+      "przystankiSymbole": [
+        "BALT71",
+        "BUDZ41",
+        "BULG41",
+        "DRZE41",
+        "FRWO42",
+        "GROC41",
+        "GRUD72",
+        "GWAR71",
+        "KORN44",
+        "KORN78",
+        "LACI42",
+        "MATE71",
+        "MORO72",
+        "MRCI72",
+        "OSLE42",
+        "OSTR41",
+        "OSTY42",
+        "PIAR42",
+        "PK42",
+        "PLBE72",
+        "POKA42",
+        "PP72",
+        "RKAP74",
+        "RONJ41",
+        "ROSK41",
+        "SZWA42",
+        "SZWE42",
+        "WEGO42",
+        "WOJS41",
+        "WROC72",
+        "ZAME72"
+      ],
+      "brygady": 6,
       "brygady_laczone": []
     },
     {
@@ -2333,7 +2380,7 @@
         "ZAME01",
         "ZAME02"
       ],
-      "brygady": 14,
+      "brygady": 16,
       "brygady_laczone": [
         "193"
       ]
@@ -2414,7 +2461,7 @@
         "WOPO04",
         "WOPO08"
       ],
-      "brygady": 14,
+      "brygady": 15,
       "brygady_laczone": []
     },
     {
@@ -3383,7 +3430,7 @@
         "ZERO71",
         "ZERO72"
       ],
-      "brygady": 16,
+      "brygady": 17,
       "brygady_laczone": [
         "171"
       ]
@@ -11956,15 +12003,14 @@
         "Ogrody",
         "Ogrody"
       ],
-      "przebieg": "OGRODY - D\u0105browskiego - Baranowo/Ametystowa - Prze\u017amierowo/Ko\u015bcielna - Prze\u017amierowo/Rynkowa - Baranowo/ - Baranowo/Szamotulska - Chyby/Kasztanowa - Chyby/ - Chyby/Szkolna - Chyby/Szamotulska - Baranowo/Szamotulska - Baranowo/Wypoczynkowa - Prze\u017amierowo/Rynkowa - Baranowo/Ametystowa - D\u0105browskiego - Polska - Nowina - Szpitalna - OGRODY",
+      "przebieg": "OGRODY - D\u0105browskiego - Baranowo/Ametystowa - Prze\u017amierowo/Ko\u015bcielna - Prze\u017amierowo/Rynkowa - Baranowo/Szamotulska - Chyby/Kasztanowa - Chyby/ - Chyby/Szkolna - Chyby/Szamotulska - Baranowo/Szamotulska - Prze\u017amierowo/Rynkowa - Baranowo/Ametystowa - D\u0105browskiego - Polska - Nowina - Szpitalna - OGRODY",
       "color1": "525252",
       "color2": "FFFFFF",
       "przystankiSymbole": [
+        "BNKLO01",
+        "BNKLO02",
         "BNRUB01",
         "BNRUB02",
-        "BNSPO01",
-        "BNSZK01",
-        "BNSZK02",
         "BNUNP01",
         "BNUNP02",
         "BUZA01",
