@@ -796,7 +796,9 @@
         "WIOS72"
       ],
       "brygady": 15,
-      "brygady_laczone": []
+      "brygady_laczone": [
+        "201"
+      ]
     },
     {
       "name": "13",
@@ -1114,7 +1116,7 @@
         "Franowo",
         "Ogrody"
       ],
-      "przebieg": "FRANOWO - Szwajcarska - Pia\u015bnicka - Trasa K\u00f3rnicka - Warczyg\u0142owy - Jana Paw\u0142a II - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - D\u0105browskiego - OGRODY",
+      "przebieg": "FRANOWO - Szwajcarska - Pia\u015bnicka - Trasa K\u00f3rnicka - Warczyg\u0142owy - Jana Paw\u0142a II - Krzywoustego - Kr\u00f3lowej Jadwigi - Matyi - Roosevelta - \u015awi\u0119ty Marcin - Gwarna - Fredry - D\u0105browskiego - OGRODY",
       "color1": "FEDB00",
       "color2": "000000",
       "przystankiSymbole": [
@@ -1385,77 +1387,6 @@
         "WSKA01",
         "ZIEB02",
         "ZIEK02"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
-      "name": "123",
-      "typ": "bus",
-      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
-      "petle": [
-        "Krzesiny",
-        "Staro\u0142\u0119ka PKM"
-      ],
-      "przebieg": "KRZESINY - Pabianicka - Garaszewo - Sandomierska - O\u015bwi\u0119cimska - \u017beglarska - Staro\u0142\u0119cka - Ksi\u0105\u017c\u0119ca - STARO\u0141\u0118KA PKM",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "GARA01",
-        "GARA02",
-        "KOTW01",
-        "KOTW02",
-        "KRNY02",
-        "OSKA01",
-        "OSKA02",
-        "RAKA01",
-        "RAKA02",
-        "ROMI03",
-        "ROMI06",
-        "SAND02",
-        "SMIG01",
-        "SMIG02",
-        "STAR30",
-        "SWAN01",
-        "SWAN02",
-        "ZEGL02",
-        "ZEGL03"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
-      "name": "124",
-      "typ": "bus",
-      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
-      "petle": [
-        "Safony",
-        "Instytut Technologiczno-Przyrodniczy"
-      ],
-      "przebieg": "SAFONY - Safony - Literacka - Koszali\u0144ska - \u017bo\u0142nierzy Wykl\u0119tych - Fieldorfa - Koszali\u0144ska - Biskupi\u0144ska - INSTYTUT TECHNOLOGICZNO-PRZYRODNICZY",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "FIEL01",
-        "HEZJ01",
-        "HEZJ02",
-        "INTP01",
-        "INTP02",
-        "JAKI01",
-        "JAKI02",
-        "KARS01",
-        "KARS02",
-        "KONT01",
-        "KONT02",
-        "LITA01",
-        "LITA03",
-        "SAFO01",
-        "STST02",
-        "STST03",
-        "STST04",
-        "WIEN01",
-        "WIEN02",
-        "ZOWY02"
       ],
       "brygady": 1,
       "brygady_laczone": []
@@ -1944,7 +1875,7 @@
         "WIEP01",
         "WIEP02"
       ],
-      "brygady": 7,
+      "brygady": 6,
       "brygady_laczone": []
     },
     {
@@ -2311,9 +2242,7 @@
         "ZAME02"
       ],
       "brygady": 14,
-      "brygady_laczone": [
-        "193"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "164",
@@ -2822,8 +2751,10 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 5,
-      "brygady_laczone": []
+      "brygady": 6,
+      "brygady_laczone": [
+        "178"
+      ]
     },
     {
       "name": "174",
@@ -3134,8 +3065,9 @@
         "ZAWA02",
         "ZAWA03"
       ],
-      "brygady": 18,
+      "brygady": 19,
       "brygady_laczone": [
+        "173",
         "183"
       ]
     },
@@ -3423,7 +3355,7 @@
         "ZAWA02",
         "ZAWA03"
       ],
-      "brygady": 14,
+      "brygady": 13,
       "brygady_laczone": [
         "178"
       ]
@@ -3639,24 +3571,15 @@
       "typ": "bus",
       "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
       "petle": [
-        "Umultowo Szko\u0142a",
+        "Morasko",
         "Osiedle Sobieskiego"
       ],
-      "przebieg": "UMULTOWO SZKO\u0141A - Zagajnikowa - Dzi\u0119gielowa - Naramowicka - Radojewo - Pio\u0142unowa - Radojewo - Ja\u015bkowiaka - Morasko - Str\u00f3\u017cy\u0144skiego - Szymanowskiego - Szeligowskiego - Str\u00f3\u017cy\u0144skiego - OS. SOBIESKIEGO",
+      "przebieg": "MORASKO - Morasko - Str\u00f3\u017cy\u0144skiego - Szymanowskiego - Szeligowskiego - Str\u00f3\u017cy\u0144skiego - OS. SOBIESKIEGO",
       "color1": "525252",
       "color2": "FFFFFF",
       "przystankiSymbole": [
-        "ARNI01",
-        "ARNI02",
         "DESZ01",
         "DESZ02",
-        "DUNZ01",
-        "DUNZ02",
-        "JSNZ01",
-        "JSNZ02",
-        "KRES03",
-        "LOPI01",
-        "LOPI02",
         "MOCM01",
         "MOCM02",
         "MOKO01",
@@ -3666,13 +3589,6 @@
         "OSMA02",
         "OSZY01",
         "OSZY02",
-        "RADO01",
-        "RADO02",
-        "RDWA01",
-        "RDWA02",
-        "RDWA03",
-        "RUMA01",
-        "RUMA02",
         "SOB21",
         "SOB30",
         "SZKL01",
@@ -3681,15 +3597,11 @@
         "SZLI02",
         "SZYM01",
         "SZYM08",
-        "UMSZ02",
-        "UMTA01",
-        "UMTA02",
-        "WDNZ01",
         "WIED01",
         "WIET01",
         "WIET02"
       ],
-      "brygady": 2,
+      "brygady": 1,
       "brygady_laczone": []
     },
     {
@@ -3976,9 +3888,7 @@
         "ZERO72"
       ],
       "brygady": 19,
-      "brygady_laczone": [
-        "163"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "194",
@@ -4106,10 +4016,8 @@
         "UAMG02",
         "UAMK02"
       ],
-      "brygady": 10,
-      "brygady_laczone": [
-        "348"
-      ]
+      "brygady": 9,
+      "brygady_laczone": []
     },
     {
       "name": "201",
@@ -4188,8 +4096,10 @@
         "ZIII41",
         "ZIII42"
       ],
-      "brygady": 4,
-      "brygady_laczone": []
+      "brygady": 22,
+      "brygady_laczone": [
+        "12"
+      ]
     },
     {
       "name": "212",
@@ -4272,7 +4182,7 @@
         "ZAME01",
         "ZAME02"
       ],
-      "brygady": 3,
+      "brygady": 4,
       "brygady_laczone": []
     },
     {
@@ -4345,7 +4255,7 @@
         "TERM02",
         "URWO01"
       ],
-      "brygady": 2,
+      "brygady": 12,
       "brygady_laczone": []
     },
     {
@@ -4444,7 +4354,7 @@
         "WLOD01",
         "WLOD02"
       ],
-      "brygady": 3,
+      "brygady": 18,
       "brygady_laczone": []
     },
     {
@@ -4542,7 +4452,7 @@
         "ZNTK01",
         "ZNTK02"
       ],
-      "brygady": 6,
+      "brygady": 17,
       "brygady_laczone": []
     },
     {
@@ -4615,7 +4525,7 @@
         "WOPO08",
         "ZOWY02"
       ],
-      "brygady": 3,
+      "brygady": 10,
       "brygady_laczone": [
         "226"
       ]
@@ -4677,7 +4587,7 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 2,
+      "brygady": 9,
       "brygady_laczone": []
     },
     {
@@ -4786,7 +4696,7 @@
         "WIKA01",
         "WIKA02"
       ],
-      "brygady": 5,
+      "brygady": 21,
       "brygady_laczone": []
     },
     {
@@ -4841,7 +4751,7 @@
         "ZERO71",
         "ZERO72"
       ],
-      "brygady": 1,
+      "brygady": 5,
       "brygady_laczone": []
     },
     {
@@ -4906,7 +4816,7 @@
         "WIEL01",
         "WIEP01"
       ],
-      "brygady": 4,
+      "brygady": 10,
       "brygady_laczone": []
     },
     {
@@ -4988,7 +4898,7 @@
         "ZEGL01",
         "ZEGL02"
       ],
-      "brygady": 2,
+      "brygady": 8,
       "brygady_laczone": []
     },
     {
@@ -5108,7 +5018,7 @@
         "ZIEM02",
         "ZLOT01"
       ],
-      "brygady": 3,
+      "brygady": 14,
       "brygady_laczone": []
     },
     {
@@ -5171,7 +5081,7 @@
         "TREB02",
         "URWO01"
       ],
-      "brygady": 2,
+      "brygady": 10,
       "brygady_laczone": []
     },
     {
@@ -5252,7 +5162,7 @@
         "WISE04",
         "WORD02"
       ],
-      "brygady": 4,
+      "brygady": 15,
       "brygady_laczone": []
     },
     {
@@ -5326,7 +5236,7 @@
         "WOPO04",
         "ZOWY01"
       ],
-      "brygady": 3,
+      "brygady": 12,
       "brygady_laczone": [
         "216"
       ]
@@ -5377,58 +5287,194 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 3,
+      "brygady": 5,
       "brygady_laczone": []
     },
     {
-      "name": "231",
+      "name": "252",
       "typ": "bus",
-      "agency": "Miejskie Przedsi\u0119biorstwo Komunikacyjne Sp. z o.o. w Poznaniu",
+      "agency": "Przedsi\u0119biorstwo Wielobran\u017cowe TRANSKOM Sp. z o.o.",
       "petle": [
-        "Wroc\u0142awska",
-        "Unii Lubelskiej"
+        "Rondo \u015ar\u00f3dka",
+        "Przeb\u0119dowo P\u0119tla"
       ],
-      "przebieg": "WROC\u0141AWSKA - Podg\u00f3rna - Pl. Bernardy\u0144ski - Mostowa - K\u00f3rnicka - Jana Paw\u0142a II - Brne\u0144ska - Milcza\u0144ska - Inflancka - Pia\u015bnicka - Chartowo - \u017begrze - Unii Lubelskiej - UNII LUBELSKIEJ",
+      "przebieg": "RONDO \u015aR\u00d3DKA - Jana Paw\u0142a II - Podwale - Prymasa Hlonda - Ba\u0142tycka - Gdy\u0144ska - Kozieg\u0142owy/Gdy\u0144ska - Czerwonak/Gdy\u0144ska - Mi\u0119kowo/Pozna\u0144ska - Owi\u0144ska/Pozna\u0144ska - Owi\u0144ska/Kolejowa - Owi\u0144ska/Dworcowa - Owi\u0144ska/Zielona - Owi\u0144ska/Ks. Piotrowskiego - Bolechowo/Pozna\u0144ska - Bolechowo/Poligonowa - Bolechowo-Os./Wojska Polskiego - Promnice/Wojska Polskiego - Biedrusko/Parkowa - Biedrusko/Zjednoczenia - Promnice/Wojska Polskiego - Bolechowo-Os./Obornicka - Szlach\u0119cin/ - M. Go\u015blina/Kutrzeby - M. Go\u015blina/D\u0142uga - M. Go\u015blina/Pozna\u0144ska - M. Go\u015blina/Mostowa - M. Go\u015blina/Kolejowa - M. Go\u015blina/Rogozi\u0144ska - Przeb\u0119dowo/ - PRZEB\u0118DOWO P\u0118TLA",
       "color1": "000000",
       "color2": "FFFFFF",
       "przystankiSymbole": [
-        "BOBR02",
-        "BRKA01",
-        "BRKA02",
-        "KORN78",
-        "LAKO42",
-        "MORO71",
-        "MORO72",
-        "OCZ71",
-        "OCZ72",
-        "OJAG02",
-        "OJAG03",
-        "ORGN01",
-        "ORGN02",
-        "OSTY01",
-        "OSTY02",
-        "PLBE02",
-        "PLBE71",
-        "PLWL42",
-        "PP71",
-        "PP72",
-        "RRAT73",
-        "RRAT74",
-        "TADE01",
-        "TADE02",
-        "UNLU01",
-        "UNLU02",
-        "WIAT02",
-        "WIAT03",
-        "WROC71",
-        "Z I01",
-        "Z I02",
-        "Z II01",
-        "Z II02",
-        "ZIII01",
-        "ZIII02"
+        "BALA01",
+        "BALA03",
+        "BIPRK01",
+        "BIPRK02",
+        "BOFAU01",
+        "BOFAU02",
+        "BOKAS01",
+        "BOKAS02",
+        "BOPOL01",
+        "BOPOL04",
+        "BOPRZ01",
+        "BOPRZ02",
+        "BOSZK01",
+        "BOSZK02",
+        "BOWOJ01",
+        "BOWOJ02",
+        "CEELE01",
+        "CEELE02",
+        "CEKRE01",
+        "CEKRE02",
+        "CEOPP01",
+        "CEOPP02",
+        "CEPKM01",
+        "CEPKM02",
+        "CESZK01",
+        "CESZK02",
+        "CHEM02",
+        "CHEM04",
+        "CZEA01",
+        "CZEA02",
+        "GDYN01",
+        "GDYN02",
+        "HLDA01",
+        "HLDA02",
+        "KAIN01",
+        "KAIN02",
+        "KZLIP01",
+        "KZLIP02",
+        "KZZON01",
+        "KZZON02",
+        "MGCME01",
+        "MGCME02",
+        "MGKRT02",
+        "MGLES01",
+        "MGLES02",
+        "MGMOD01",
+        "MGNRY01",
+        "MGOKR01",
+        "MGOKR02",
+        "MGPKM01",
+        "MGPKM02",
+        "MGPOL01",
+        "MGPOL02",
+        "MGPOZ01",
+        "MGPOZ02",
+        "MWKOL01",
+        "MWKOL02",
+        "OWKSP03",
+        "OWKSP04",
+        "OWLIP01",
+        "OWLIP02",
+        "OWOGR01",
+        "OWOGR02",
+        "OWPAR01",
+        "OWPAR02",
+        "OWPKM01",
+        "OWPKM02",
+        "PDPAR01",
+        "PDPAR02",
+        "PDPET01",
+        "PRPLN01",
+        "PRPLN02",
+        "ROSR03",
+        "ROSR04",
+        "ROSR30",
+        "SHCIN01",
+        "SHCIN02",
+        "SMNA01",
+        "SMNA02",
+        "ZAWA02",
+        "ZAWA03"
       ],
-      "brygady": 2,
+      "brygady": 1,
+      "brygady_laczone": []
+    },
+    {
+      "name": "253",
+      "typ": "bus",
+      "agency": "Zak\u0142ad Komunikacji Publicznej Suchy Las Sp. z o.o.",
+      "petle": [
+        "Osiedle Sobieskiego",
+        "Chludowo Szko\u0142a"
+      ],
+      "przebieg": "OS. SOBIESKIEGO - Str\u00f3\u017cy\u0144skiego - Szeligowskiego - Szymanowskiego - Str\u00f3\u017cy\u0144skiego - Morasko - Suchy Las/Meteorytowa - Suchy Las/Le\u015bna - Suchy Las/Obornicka - Jelonek/Obornicka - Z\u0142otniki/Obornicka - Z\u0142otniki/\u0141agiewnicka - Z\u0142otniki/Obornicka - Z\u0142otkowo/Obornicka - Z\u0142otkowo/Lipowa - Z\u0142otkowo/Z\u0142ota - Z\u0142otkowo/Sobocka - Gol\u0119czewo/Dworcowa - Ziel\u0105tkowo/Dworcowa - Ziel\u0105tkowo/Le\u015bna - Ziel\u0105tkowo/Dworcowa - Chludowo/Dworcowa - Chludowo/Pozna\u0144ska - CHLUDOWO SZKO\u0141A",
+      "color1": "000000",
+      "color2": "FFFFFF",
+      "przystankiSymbole": [
+        "CHKOS02",
+        "CHNAT01",
+        "CHNAT02",
+        "CHPKM01",
+        "CHPKM02",
+        "CHRYN02",
+        "CHSZK02",
+        "CHTYS01",
+        "CHTYS02",
+        "CHWAR01",
+        "CHWAR02",
+        "GOOBO01",
+        "GOOBO02",
+        "GOPKM01",
+        "GOPKM02",
+        "GOPRO01",
+        "GOPRO02",
+        "GOSZK01",
+        "GOSZK02",
+        "JENEK01",
+        "JENEK02",
+        "OSMA01",
+        "OSMA02",
+        "OSZY01",
+        "OSZY02",
+        "SLKON01",
+        "SLKON02",
+        "SLKOS01",
+        "SLNWR01",
+        "SLNWR02",
+        "SLPRZ01",
+        "SLPRZ02",
+        "SLSPR01",
+        "SLSPR02",
+        "SLSTR01",
+        "SLSTR02",
+        "SLSZK01",
+        "SLSZK02",
+        "SOB21",
+        "SOB30",
+        "SZLI01",
+        "SZLI02",
+        "SZYM01",
+        "SZYM08",
+        "WIED01",
+        "WIET01",
+        "WIET02",
+        "ZILAS01",
+        "ZILAS02",
+        "ZIOSP01",
+        "ZIOSP02",
+        "ZIPOG01",
+        "ZIPOG02",
+        "ZISWI01",
+        "ZISWI02",
+        "ZIWSP01",
+        "ZIWSP02",
+        "ZLLAG01",
+        "ZLLAG02",
+        "ZLPAW01",
+        "ZLPAW02",
+        "ZLWIE01",
+        "ZLZIE01",
+        "ZLZIE02",
+        "ZLZLO01",
+        "ZLZLO02",
+        "ZOCED01",
+        "ZOCED02",
+        "ZOSOB01",
+        "ZOSOB02",
+        "ZOWIE01",
+        "ZOWIE02",
+        "ZOZYT01",
+        "ZOZYT02"
+      ],
+      "brygady": 1,
       "brygady_laczone": []
     },
     {
@@ -5513,7 +5559,7 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 5,
+      "brygady": 7,
       "brygady_laczone": []
     },
     {
@@ -5566,7 +5612,7 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 4,
+      "brygady": 6,
       "brygady_laczone": [
         "321"
       ]
@@ -5625,7 +5671,7 @@
         "WRSZ01",
         "WRSZ02"
       ],
-      "brygady": 4,
+      "brygady": 7,
       "brygady_laczone": [
         "320"
       ]
@@ -5765,7 +5811,7 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 2,
+      "brygady": 4,
       "brygady_laczone": []
     },
     {
@@ -5953,7 +5999,7 @@
         "ZAWA01",
         "ZAWA02"
       ],
-      "brygady": 4,
+      "brygady": 7,
       "brygady_laczone": [
         "341"
       ]
@@ -6042,9 +6088,7 @@
         "WDNZ02"
       ],
       "brygady": 8,
-      "brygady_laczone": [
-        "198"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "381",
@@ -6704,7 +6748,7 @@
         "TERM01",
         "TERM02"
       ],
-      "brygady": 12,
+      "brygady": 13,
       "brygady_laczone": []
     },
     {
@@ -6749,8 +6793,7 @@
       "brygady": 13,
       "brygady_laczone": [
         "406",
-        "407",
-        "484"
+        "407"
       ]
     },
     {
@@ -6897,7 +6940,7 @@
         "XOSTA01",
         "XOSTA02"
       ],
-      "brygady": 14,
+      "brygady": 17,
       "brygady_laczone": [
         "498"
       ]
@@ -7062,8 +7105,7 @@
       ],
       "brygady": 13,
       "brygady_laczone": [
-        "432",
-        "433"
+        "432"
       ]
     },
     {
@@ -7196,9 +7238,7 @@
         "WIEP02"
       ],
       "brygady": 6,
-      "brygady_laczone": [
-        "431"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "484",
@@ -7227,9 +7267,7 @@
         "ZATRA03"
       ],
       "brygady": 6,
-      "brygady_laczone": [
-        "405"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "485",
@@ -7329,7 +7367,7 @@
         "SEMIO02",
         "SEPET01"
       ],
-      "brygady": 10,
+      "brygady": 14,
       "brygady_laczone": []
     },
     {
@@ -7492,7 +7530,7 @@
         "SDWPR01",
         "SDWPR02"
       ],
-      "brygady": 7,
+      "brygady": 8,
       "brygady_laczone": []
     },
     {
@@ -7520,7 +7558,7 @@
         "XOSZK01",
         "XOSZK02"
       ],
-      "brygady": 4,
+      "brygady": 8,
       "brygady_laczone": [
         "493"
       ]
@@ -7556,7 +7594,7 @@
         "XOSTA01",
         "XOSTA02"
       ],
-      "brygady": 5,
+      "brygady": 9,
       "brygady_laczone": [
         "492"
       ]
@@ -7749,7 +7787,7 @@
         "ZAOLS01",
         "ZAOSE01"
       ],
-      "brygady": 10,
+      "brygady": 13,
       "brygady_laczone": [
         "412"
       ]
@@ -7802,7 +7840,7 @@
         "ZATRA01",
         "ZATRA02"
       ],
-      "brygady": 9,
+      "brygady": 11,
       "brygady_laczone": []
     },
     {
@@ -7850,7 +7888,7 @@
         "SYJEZ01",
         "SYJEZ02"
       ],
-      "brygady": 5,
+      "brygady": 8,
       "brygady_laczone": []
     },
     {
@@ -7980,7 +8018,7 @@
         "SWKI01",
         "SWKI02"
       ],
-      "brygady": 2,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -8164,57 +8202,6 @@
       "brygady_laczone": []
     },
     {
-      "name": "513",
-      "typ": "bus",
-      "agency": "K\u00f3rnickie Przedsi\u0119biorstwo Autobusowe KOMBUS Sp. z o.o.",
-      "petle": [
-        "Krzesiny",
-        "K\u00f3rnik Bnin Osiedle"
-      ],
-      "przebieg": "KRZESINY - Pabianicka - Tarnowska - Krzywoustego - Jaryszki/Krzywoustego - Jaryszki/Sk\u0142adowa - Koninko/Sk\u0142adowa - Koninko/Magazynowa - G\u0105dki/Pozna\u0144ska - Robakowo/Pozna\u0144ska - Skrzynki/Pozna\u0144ska - K\u00f3rnik/Pozna\u0144ska - K\u00f3rnik/Pl. Niepodleg\u0142o\u015bci - K\u00f3rnik/Zamkowa - K\u00f3rnik/Armii Krajowej - K\u00f3rnik/\u015aremska - K\u00d3RNIK BNIN OSIEDLE",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "GDWEZ02",
-        "JRMAG01",
-        "JRSKL01",
-        "JRSKL02",
-        "KDBIE01",
-        "KDBIE02",
-        "KDBOS02",
-        "KDBRY01",
-        "KDBRY02",
-        "KDBWI01",
-        "KDBWI02",
-        "KDNIE01",
-        "KDNIE02",
-        "KDPOP01",
-        "KDPOP02",
-        "KDPRO01",
-        "KDPRO02",
-        "KDREJ01",
-        "KDREJ02",
-        "KRNY01",
-        "KRNY02",
-        "KRSZ01",
-        "KRSZ02",
-        "KRWI01",
-        "KRWI02",
-        "KXDRU01",
-        "KXDRU02",
-        "KXMAG01",
-        "KXMAG02",
-        "NKRZ01",
-        "NKRZ02",
-        "RBWEZ01",
-        "RBWEZ02",
-        "SYJEZ01",
-        "SYJEZ02"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
       "name": "527",
       "typ": "bus",
       "agency": "K\u00f3rnickie Przedsi\u0119biorstwo Autobusowe KOMBUS Sp. z o.o.",
@@ -8283,7 +8270,7 @@
         "ZEGL01",
         "ZEGL02"
       ],
-      "brygady": 4,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -8356,7 +8343,7 @@
         "ZMRYN01",
         "ZMRYN02"
       ],
-      "brygady": 3,
+      "brygady": 4,
       "brygady_laczone": []
     },
     {
@@ -8434,10 +8421,8 @@
         "PSPLD01",
         "PSWIE01"
       ],
-      "brygady": 5,
-      "brygady_laczone": [
-        "591"
-      ]
+      "brygady": 6,
+      "brygady_laczone": []
     },
     {
       "name": "582",
@@ -8568,43 +8553,55 @@
         "XLSKR01"
       ],
       "brygady": 4,
-      "brygady_laczone": [
-        "580"
-      ]
+      "brygady_laczone": []
     },
     {
       "name": "592",
       "typ": "bus",
       "agency": "K\u00f3rnickie Przedsi\u0119biorstwo Autobusowe KOMBUS Sp. z o.o.",
       "petle": [
-        "K\u00f3rnik Plac Niepodleg\u0142o\u015bci",
-        "Robakowo Szko\u0142a"
+        "Robakowo Szko\u0142a",
+        "K\u00f3rnik Plac Niepodleg\u0142o\u015bci"
       ],
-      "przebieg": "K\u00d3RNIK PL. NIEPODLEG\u0141O\u015aCI - K\u00f3rnik/Pl. Niepodleg\u0142o\u015bci - K\u00f3rnik/Dworcowa - K\u00f3rnik/Pozna\u0144ska - Dzie\u0107mierowo/Dworcowa - Szczodrzykowo/Dworcowa - Szczodrzykowo/Ogrodowa - Szczodrzykowo/Pozna\u0144ska - Dachowa/Okr\u0119\u017cna - Dachowa/Pozna\u0144ska - Robakowo/Pozna\u0144ska - Robakowo/Wiejska - Robakowo/Szkolna - ROBAKOWO SZKO\u0141A",
+      "przebieg": "ROBAKOWO SZKO\u0141A - Robakowo/Szkolna - Robakowo/Wiejska - Dachowa/Pozna\u0144ska - Dachowa/Okr\u0119\u017cna - Dachowa/Pozna\u0144ska - Szczodrzykowo/Pozna\u0144ska - Szczodrzykowo/Dworcowa - Dzie\u0107mierowo/Dworcowa - K\u00f3rnik/Pozna\u0144ska - K\u00f3rnik/Pl. Niepodleg\u0142o\u015bci - K\u00d3RNIK PL. NIEPODLEG\u0141O\u015aCI",
       "color1": "FFFFFF",
       "color2": "000000",
       "przystankiSymbole": [
+        "DHKLO01",
         "DHKLO04",
+        "DHKRE01",
         "DHKRE02",
+        "DHOKE01",
         "DHOKE02",
         "DHTEC02",
+        "DHWIA01",
         "DHWIA02",
         "DZLES01",
+        "DZLES02",
         "DZPOL01",
+        "DZPOL02",
         "DZSLO01",
+        "DZSLO02",
+        "KDNIE01",
         "KDNIE02",
+        "KDPOP01",
         "KDPOP02",
+        "KDREJ01",
         "KDREJ02",
         "KDSZK01",
         "RBSZE02",
         "RBSZK01",
+        "RBWIE03",
         "RBWIE04",
         "SCOGR01",
+        "SCOGR02",
         "SCPKM01",
+        "SCPKM02",
         "SCSZK01",
+        "SCTRZ01",
         "SCTRZ02"
       ],
-      "brygady": 1,
+      "brygady": 2,
       "brygady_laczone": []
     },
     {
@@ -8954,7 +8951,7 @@
         "PLBE02",
         "WIEL01"
       ],
-      "brygady": 7,
+      "brygady": 6,
       "brygady_laczone": []
     },
     {
@@ -9144,7 +9141,7 @@
         "SWIE02",
         "SWIE03"
       ],
-      "brygady": 4,
+      "brygady": 5,
       "brygady_laczone": []
     },
     {
@@ -9499,26 +9496,33 @@
       "typ": "bus",
       "agency": "Przedsi\u0119biorstwo Us\u0142ug Komunalnych sp. z o.o. w Mosinie",
       "petle": [
-        "Mosina Dworzec Kolejowy",
-        "K\u00f3rnik Szko\u0142a Nr 1"
+        "K\u00f3rnik Szko\u0142a Nr 1",
+        "Mosina Dworzec Kolejowy"
       ],
-      "przebieg": "MOSINA DWORZEC KOLEJOWY - Mosina/Dworcowa - Mosina/Mostowa - Mosina/Rzeczypospolitej Mosi\u0144skiej - Puszczykowo/Kraszewskiego - Rogalinek/Mostowa - Rogalinek/Pozna\u0144ska - Sasinowo/Pozna\u0144ska - Rogalin/Mosi\u0144ska - \u015awi\u0105tniki/\u015aremska - Radzewice/D\u0142uga - \u015awi\u0105tniki/\u015aremska - Mieczewo/Rogali\u0144ska - Mieczewo/Szeroka - Czo\u0142owo/Czo\u0142owo - K\u00f3rnik/Pozna\u0144ska - K\u00f3rnik/Pl. Niepodleg\u0142o\u015bci - K\u00f3rnik/Dworcowa - K\u00d3RNIK SZKO\u0141A NR 1",
+      "przebieg": "K\u00d3RNIK SZKO\u0141A NR 1 - K\u00f3rnik/Dworcowa - K\u00f3rnik/Pl. Niepodleg\u0142o\u015bci - K\u00f3rnik/Pozna\u0144ska - Czo\u0142owo/Czo\u0142owo - Mieczewo/Szeroka - Mieczewo/Rogali\u0144ska - \u015awi\u0105tniki/\u015aremska - Radzewice/D\u0142uga - \u015awi\u0105tniki/\u015aremska - Rogalin/Mosi\u0144ska - Rogalinek/Pozna\u0144ska - Sasinowo/Pozna\u0144ska - Rogalinek/Mostowa - Puszczykowo/Kraszewskiego - Mosina/Rzeczypospolitej Mosi\u0144skiej - Mosina/Mostowa - Mosina/Dworcowa - MOSINA DWORZEC KOLEJOWY",
       "color1": "FFFFFF",
       "color2": "000000",
       "przystankiSymbole": [
         "CLWIE01",
         "KDNIE01",
+        "KDNIE02",
         "KDPOP01",
+        "KDPOP02",
         "KDSZK01",
         "MIMIE02",
         "MIOSA01",
+        "MIOSA02",
         "MODWK02",
+        "MORON01",
         "MORON02",
+        "MORZM02",
         "MORZM03",
         "PUNIW02",
         "REMOS01",
+        "REMOS02",
         "RESKR01",
         "RIMUZ01",
+        "RIMUZ02",
         "RZRII01",
         "RZRZI01",
         "RZRZI02",
@@ -9908,7 +9912,7 @@
         "TRZE03",
         "TRZE04"
       ],
-      "brygady": 4,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -10105,75 +10109,10 @@
         "ZONK01",
         "ZONK02"
       ],
-      "brygady": 5,
+      "brygady": 6,
       "brygady_laczone": [
         "177"
       ]
-    },
-    {
-      "name": "728",
-      "typ": "bus",
-      "agency": "Przedsi\u0119biorstwo Us\u0142ug Komunalnych Komorniki sp. z o.o.",
-      "petle": [
-        "Pal\u0119dzie Dworzec Kolejowy",
-        "Ogrody"
-      ],
-      "przebieg": "PAL\u0118DZIE DWORZEC KOLEJOWY - D\u0105br\u00f3wka/Pozna\u0144ska - D\u0105br\u00f3wka/D\u0142uga - D\u0105browa/Le\u015bna - D\u0105browa/Wiejska - Sk\u00f3rzewo/Kozierowskiego - Sk\u00f3rzewo/Pozna\u0144ska - Z\u0142otowska - Bukowska - Szpitalna - OGRODY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "BUPO01",
-        "DBLES01",
-        "DBLES02",
-        "DBWIL01",
-        "DBWIL02",
-        "DKKAS01",
-        "DKKAS02",
-        "DKLAS01",
-        "DKLAS02",
-        "DKPAR01",
-        "DKPAR02",
-        "FOED01",
-        "FOED02",
-        "KLRA01",
-        "KLRA02",
-        "KOPC01",
-        "KOPC02",
-        "LAWI01",
-        "LAWI02",
-        "LESK01",
-        "LESK02",
-        "MALE01",
-        "MALE02",
-        "OGDY01",
-        "OGDY12",
-        "OWCZ01",
-        "OWCZ02",
-        "PADWR01",
-        "ROLW02",
-        "ROLW04",
-        "SKGIM01",
-        "SKGIM02",
-        "SKGRA01",
-        "SKGRA02",
-        "SKKOS01",
-        "SKKOS02",
-        "SKOSM01",
-        "SKOSM02",
-        "SKSZA01",
-        "SKSZA02",
-        "SWOB01",
-        "SWOB02",
-        "SZPI01",
-        "SZPI02",
-        "ZGOR01",
-        "ZGOR02",
-        "ZLDZ01",
-        "ZLDZ02",
-        "ZLOT02"
-      ],
-      "brygady": 2,
-      "brygady_laczone": []
     },
     {
       "name": "729",
@@ -10260,7 +10199,7 @@
         "ZLDZ02",
         "ZLOT02"
       ],
-      "brygady": 6,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -10322,295 +10261,6 @@
         "WISLO02",
         "WIWIR01",
         "WIWIR02"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
-      "name": "790",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Tarnowo Podg\u00f3rne Termy",
-        "Dopiewo Dworzec Kolejowy"
-      ],
-      "przebieg": "TARNOWO PDG TERMY - Tarnowo Pdg/Nowa - Tarnowo Pdg/Pozna\u0144ska - Jankowice/Pozna\u0144ska - Lus\u00f3wko/Tarnowska - Lus\u00f3wko/Zespo\u0142owa - Lus\u00f3wko/Otowska - Sieros\u0142aw/Prosta - Sieros\u0142aw/Bukowska - Sieros\u0142aw/Dworska - Sieros\u0142aw/Bukowska - Wi\u0119ckowice/Gromadzka - Fia\u0142kowo/Gromadzka - Dopiewo/Wi\u0119ckowska - Dopiewo/Pozna\u0144ska - Dopiewo/Le\u015bna - DOPIEWO DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DODWK01",
-        "DOKAS01",
-        "DOKAS02",
-        "DOKOS01",
-        "DOKOS02",
-        "DOWDW01",
-        "DOWDW02",
-        "DOWJE01",
-        "DOWJE02",
-        "FIALK01",
-        "FIALK02",
-        "JNPRZ01",
-        "JNPRZ02",
-        "LKBOS01",
-        "LKBOS02",
-        "LKDOP01",
-        "LKDOP02",
-        "LKPET01",
-        "LKPET02",
-        "LKSZA01",
-        "LKSZA02",
-        "SIDWA01",
-        "SIDWA02",
-        "SIDZI01",
-        "SIJED01",
-        "SIJED02",
-        "SIKSZ01",
-        "SIKSZ02",
-        "SIPRO01",
-        "SIPRO02",
-        "SIWIE02",
-        "TPLIC02",
-        "TPNOW01",
-        "TPOSI02",
-        "TPPIA01",
-        "TPPIA02",
-        "TPTER01",
-        "TPTER02",
-        "WKBLO01",
-        "WKBLO02",
-        "WKGRO01",
-        "WKGRO02",
-        "WKSZK01",
-        "WKSZK02"
-      ],
-      "brygady": 2,
-      "brygady_laczone": []
-    },
-    {
-      "name": "791",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Trzcielin P\u0119tla",
-        "Dopiewo Dworzec Kolejowy"
-      ],
-      "przebieg": "TRZCIELIN P\u0118TLA - Trzcielin/Kopy - Konarzewo/Ko\u015bcielna - Konarzewo/Pozna\u0144ska - Konarzewo/Ko\u015bcielna - Konarzewo/Dopiewska - Dopiewo/Dopiewska - Dopiewo/Le\u015bna - DOPIEWO DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DODWK01",
-        "DOWYZ01",
-        "DOWYZ02",
-        "KNCME01",
-        "KNCME02",
-        "KNDOP01",
-        "KNDOP02",
-        "KNKOS01",
-        "KNKOS02",
-        "KNKSH01",
-        "KNKSH02",
-        "KNPER01",
-        "KNPER02",
-        "KNPET02",
-        "KNSEZ01",
-        "KNSEZ02",
-        "TLPET01"
-      ],
-      "brygady": 3,
-      "brygady_laczone": []
-    },
-    {
-      "name": "792",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Wi\u0119ckowice Szko\u0142a",
-        "Dopiewo Dworzec Kolejowy"
-      ],
-      "przebieg": "WI\u0118CKOWICE SZKO\u0141A - Wi\u0119ckowice/Gromadzka - Fia\u0142kowo/Gromadzka - Dopiewo/Wi\u0119ckowska - Dopiewo/Pozna\u0144ska - Dopiewo/Le\u015bna - DOPIEWO DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DODWK01",
-        "DOKAS01",
-        "DOKAS02",
-        "DOKOS01",
-        "DOKOS02",
-        "DOWDW01",
-        "DOWDW02",
-        "DOWJE01",
-        "DOWJE02",
-        "FIALK01",
-        "FIALK02",
-        "WKBLO01",
-        "WKBLO02",
-        "WKGRO01",
-        "WKGRO02",
-        "WKSZK01",
-        "WKSZK02"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
-      "name": "795",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Go\u0142uski P\u0119tla",
-        "Pal\u0119dzie Dworzec Kolejowy"
-      ],
-      "przebieg": "GO\u0141USKI P\u0118TLA - Go\u0142uski/Szkolna - Go\u0142uski/Dopiewska - Pal\u0119dzie/\u017belazka - Pal\u0119dzie/Pocztowa - Pal\u0119dzie/Kolejowa - PAL\u0118DZIE DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "GSPAM01",
-        "GSPAM02",
-        "GSPET01",
-        "GSWSP01",
-        "GSWSP02",
-        "PABUR01",
-        "PABUR02",
-        "PADWR01",
-        "PANOW01",
-        "PANOW02",
-        "PAPAL01",
-        "PAPAL02"
-      ],
-      "brygady": 1,
-      "brygady_laczone": []
-    },
-    {
-      "name": "796",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "D\u0105browa Kr\u00f3tka",
-        "D\u0105br\u00f3wka Szko\u0142a"
-      ],
-      "przebieg": "D\u0104BROWA KR\u00d3TKA - D\u0105browa/Wiejska - D\u0105browa/Pozna\u0144ska - Zakrzewo/Gajowa - Zakrzewo/D\u0142uga - D\u0105br\u00f3wka/D\u0142uga - D\u0105br\u00f3wka/Pozna\u0144ska - Pal\u0119dzie/Kolejowa - D\u0105br\u00f3wka/Ja\u0142owcowa - D\u0104BR\u00d3WKA SZKO\u0141A",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DBBUK01",
-        "DBBUK02",
-        "DBWIK01",
-        "DBWIK02",
-        "DKKAS01",
-        "DKKAS02",
-        "DKLAS01",
-        "DKLAS02",
-        "DKPAR01",
-        "DKPAR02",
-        "DKSZK01",
-        "PADWR01",
-        "ZKBUK01",
-        "ZKBUK02",
-        "ZKBUK04",
-        "ZKSPO01",
-        "ZKSPO02",
-        "ZKSWI01",
-        "ZKSWI02",
-        "ZKZAC01",
-        "ZKZAC02"
-      ],
-      "brygady": 2,
-      "brygady_laczone": []
-    },
-    {
-      "name": "797",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Rondo \u0141awickich Wydm",
-        "Dopiewo Dworzec Kolejowy"
-      ],
-      "przebieg": "RONDO \u0141AWICKICH WYDM - Pozna\u0144ska - Sk\u00f3rzewo/Pozna\u0144ska - Sk\u00f3rzewo/Kozierowskiego - D\u0105browa/Wiejska - D\u0105browa/Le\u015bna - D\u0105br\u00f3wka/D\u0142uga - D\u0105br\u00f3wka/Pozna\u0144ska - Pal\u0119dzie/Pocztowa - Dopiewiec/Szkolna - Dopiewiec/Pozna\u0144ska - Dopiewo/Pozna\u0144ska - Dopiewo/Le\u015bna - DOPIEWO DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DBLES01",
-        "DBLES02",
-        "DBWIL01",
-        "DBWIL02",
-        "DKKAS01",
-        "DKKAS02",
-        "DKLAS01",
-        "DKLAS02",
-        "DKPAR01",
-        "DKPAR02",
-        "DODWK01",
-        "DOKOS01",
-        "DOKOS02",
-        "DOOSR01",
-        "DOOSR02",
-        "DPDOP01",
-        "DPDOP02",
-        "DPPRZ01",
-        "DPPRZ02",
-        "PANOW01",
-        "PANOW02",
-        "PAPAL01",
-        "PAPAL02",
-        "ROLW04",
-        "SKGIM01",
-        "SKGIM02",
-        "SKGRA01",
-        "SKGRA02",
-        "SKKOS01",
-        "SKKOS02",
-        "SKOSM01",
-        "SKOSM02",
-        "SKSZA01",
-        "SKSZA02"
-      ],
-      "brygady": 3,
-      "brygady_laczone": []
-    },
-    {
-      "name": "798",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Rondo \u0141awickich Wydm",
-        "Sk\u00f3rzewo Wiosenna"
-      ],
-      "przebieg": "RONDO \u0141AWICKICH WYDM - Sk\u00f3rzewo/Pozna\u0144ska - Sk\u00f3rzewo/ - SK\u00d3RZEWO WIOSENNA",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "ROLW04",
-        "SKCYT01",
-        "SKCYT02",
-        "SKOGR01",
-        "SKOGR02",
-        "SKSZA01",
-        "SKSZA02",
-        "SKWIO01",
-        "SKWIO02",
-        "SKWRZ01",
-        "SKWRZ02"
-      ],
-      "brygady": 2,
-      "brygady_laczone": []
-    },
-    {
-      "name": "799",
-      "typ": "bus",
-      "agency": "Urz\u0105d Gminy Dopiewo",
-      "petle": [
-        "Dopiewiec Polarna",
-        "Pal\u0119dzie Dworzec Kolejowy"
-      ],
-      "przebieg": "DOPIEWIEC POLARNA - Dopiewiec/Jesionowa - Dopiewiec/ - Pal\u0119dzie/Le\u015bna - Pal\u0119dzie/Kolejowa - PAL\u0118DZIE DWORZEC KOLEJOWY",
-      "color1": "FFFFFF",
-      "color2": "000000",
-      "przystankiSymbole": [
-        "DPPOL01",
-        "DPPOR01",
-        "PADWR01",
-        "PAWRZ01",
-        "PAWRZ02"
       ],
       "brygady": 1,
       "brygady_laczone": []
@@ -10696,7 +10346,7 @@
         "WICH01",
         "WICH02"
       ],
-      "brygady": 12,
+      "brygady": 15,
       "brygady_laczone": [
         "803"
       ]
@@ -10775,7 +10425,7 @@
         "ZONK01",
         "ZONK02"
       ],
-      "brygady": 8,
+      "brygady": 9,
       "brygady_laczone": [
         "802"
       ]
@@ -10857,7 +10507,7 @@
         "ZKZAK01",
         "ZKZAK02"
       ],
-      "brygady": 6,
+      "brygady": 7,
       "brygady_laczone": []
     },
     {
@@ -11096,7 +10746,7 @@
         "WICH01",
         "WICH02"
       ],
-      "brygady": 6,
+      "brygady": 8,
       "brygady_laczone": []
     },
     {
@@ -11254,7 +10904,7 @@
         "WICH01",
         "WICH02"
       ],
-      "brygady": 5,
+      "brygady": 7,
       "brygady_laczone": []
     },
     {
@@ -11342,7 +10992,7 @@
         "WLKE01",
         "WLKE02"
       ],
-      "brygady": 2,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -11394,46 +11044,6 @@
         "WICH02"
       ],
       "brygady": 2,
-      "brygady_laczone": []
-    },
-    {
-      "name": "825",
-      "typ": "bus",
-      "agency": "Komunikacja Gminy Tarnowo Podg\u00f3rne TPBUS Sp. z o.o.",
-      "petle": [
-        "G\u00f3ra P\u0119tla",
-        "Tarnowo Podg\u00f3rne Liceum"
-      ],
-      "przebieg": "G\u00d3RA P\u0118TLA - G\u00f3ra/Szamotulska - G\u00f3ra/Kr\u0119ta - G\u00f3ra/D\u0142uga - Kokoszczyn/Lipowa - Kokoszczyn/Dworcowa - Kokoszczyn/Lipowa - G\u00f3ra/D\u0142uga - G\u00f3ra/ - G\u00f3ra/Pozna\u0144ska - Tarnowo Pdg/23 Pa\u017adziernika - Tarnowo Pdg/Pozna\u0144ska - TARNOWO PDG LICEUM",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "GRCIE01",
-        "GRCIE02",
-        "GRDLI01",
-        "GRDLI02",
-        "GRDLII01",
-        "GRDLII02",
-        "GRKRE01",
-        "GRKRE02",
-        "GRPET02",
-        "GRSZK01",
-        "GRSZK02",
-        "KHKRE01",
-        "KHKRE02",
-        "KHPET01",
-        "TPCEN02",
-        "TPGRU01",
-        "TPLIC02",
-        "TPNOW01",
-        "TPNOW02",
-        "TPOKR01",
-        "TPOKR02",
-        "TPSZK01",
-        "TPZIE01",
-        "TPZIE02"
-      ],
-      "brygady": 3,
       "brygady_laczone": []
     },
     {
@@ -11511,7 +11121,7 @@
         "ZOZYT01",
         "ZOZYT02"
       ],
-      "brygady": 4,
+      "brygady": 5,
       "brygady_laczone": []
     },
     {
@@ -11591,7 +11201,7 @@
         "WIMO01",
         "WIMO02"
       ],
-      "brygady": 8,
+      "brygady": 11,
       "brygady_laczone": [
         "835"
       ]
@@ -11676,7 +11286,7 @@
         "ZOWY01",
         "ZOWY02"
       ],
-      "brygady": 9,
+      "brygady": 12,
       "brygady_laczone": [
         "833",
         "837"
@@ -11746,7 +11356,7 @@
         "ZOWY01",
         "ZOWY02"
       ],
-      "brygady": 6,
+      "brygady": 8,
       "brygady_laczone": [
         "835"
       ]
@@ -11802,50 +11412,6 @@
         "TPTUR02"
       ],
       "brygady": 2,
-      "brygady_laczone": []
-    },
-    {
-      "name": "886",
-      "typ": "bus",
-      "agency": "Komunikacja Gminy Tarnowo Podg\u00f3rne TPBUS Sp. z o.o.",
-      "petle": [
-        "Tarnowo Podg\u00f3rne Centrum",
-        "P\u00f3lko"
-      ],
-      "przebieg": "TARNOWO PDG CENTRUM - Tarnowo Pdg/Pozna\u0144ska - Rumianek/Nowa - Rumianek/Szkolna - Gaj Wielki/Pozna\u0144ska - M\u0142odasko/Pozna\u0144ska - Witkowice/ - Byty\u0144/Pozna\u0144ska - Byty\u0144/ - Byty\u0144/Piersko - Piersko/Piersko - P\u00f3lko/ - P\u00d3LKO",
-      "color1": "525252",
-      "color2": "FFFFFF",
-      "przystankiSymbole": [
-        "BVBYT01",
-        "BVBYT02",
-        "BYTSK06",
-        "GVOSI01",
-        "GVOSI02",
-        "MLMLO01",
-        "MLMLO02",
-        "PVOKR01",
-        "PVPOL04",
-        "PXPIE01",
-        "PXZEG01",
-        "PXZEG02",
-        "RUKLU01",
-        "RUKLU02",
-        "RUNOA01",
-        "RUNOW01",
-        "RUNOW02",
-        "RUSZK01",
-        "RUSZK02",
-        "TPCEN01",
-        "TPCEN02",
-        "TPNOW01",
-        "TPNOW02",
-        "TPPIA01",
-        "TPPIA02",
-        "WITWI02",
-        "WTWIT01",
-        "WTWIT02"
-      ],
-      "brygady": 1,
       "brygady_laczone": []
     },
     {
@@ -11959,7 +11525,7 @@
         "ZYSWI01",
         "ZYSWI02"
       ],
-      "brygady": 5,
+      "brygady": 7,
       "brygady_laczone": []
     },
     {
@@ -12113,7 +11679,7 @@
         "ZLZLO02",
         "ZLZLO03"
       ],
-      "brygady": 2,
+      "brygady": 3,
       "brygady_laczone": []
     },
     {
